@@ -1,10 +1,34 @@
 {
   "domains": [
     {
-      "name": "Tika",
+      "name": "Major",
+      "cat": "business",
+      "ar": "علامة تجارية قوية لشركة رائدة، منصة استشارات وأعمال، أو مشروع كبير يطمح للريادة",
+      "en": "A strong brand for a leading company, a business and consulting platform, or a major venture aiming for leadership"
+    },
+    {
+      "name": "Sila",
       "cat": "tech",
-      "ar": "نطاق مميز ونادر من  4 أحرف  يصلح لمنصة معلومات تكنولوجيا",
-      "en": "A distinctive 4-character miniset suitable for technology and information platforms"
+      "ar": "تطبيق تواصل وربط بين الأشخاص، منصة تشبيك أعمال، أو علامة لخدمات رقمية",
+      "en": "A connection and communication app, a business networking platform, or a digital services brand"
+    },
+    {
+      "name": "Tika",
+      "cat": "brand",
+      "ar": "علامة تجارية قصيرة وسهلة الحفظ لتطبيق أو شركة ناشئة أو منصة حجز وتذاكر",
+      "en": "A short, memorable brand for an app, a startup, or a booking and ticketing platform"
+    },
+    {
+      "name": "Waha",
+      "cat": "nature",
+      "ar": "«واحة»: علامة للسياحة والضيافة والمنتجعات، منصة رحلات صحراوية، أو مشروع عن الطبيعة والاستجمام",
+      "en": "‘Waha’ means oasis: a tourism and hospitality brand, a desert-trips platform, or a nature and wellness project"
+    },
+    {
+      "name": "Monaco",
+      "cat": "luxury",
+      "ar": "علامة فاخرة لنمط الحياة، منصة عقارات ويخوت وسياحة راقية، أو علامة أزياء وعطور",
+      "en": "A luxury lifestyle brand, a real-estate, yachts and upscale travel platform, or a fashion and fragrance label"
     }
   ],
   "categories": {}
