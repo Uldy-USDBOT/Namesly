@@ -29,6 +29,12 @@
       "cat": "luxury",
       "ar": "علامة فاخرة لنمط الحياة، منصة عقارات ويخوت وسياحة راقية، أو علامة أزياء وعطور",
       "en": "A luxury lifestyle brand, a real-estate, yachts and upscale travel platform, or a fashion and fragrance label"
+    },
+    {
+      "name": "Nine",
+      "cat": "brand",
+      "ar": "علامة رقمية قصيرة تعني «تسعة»: مناسبة لتطبيق أو شركة ناشئة أو علامة رياضية وأزياء، وتحمل إيحاء «السحابة التاسعة»",
+      "en": "A short numeric brand meaning ‘nine’: suited to an app, a startup, or a sports and fashion label, evoking ‘cloud nine’"
     }
   ],
   "categories": {}
