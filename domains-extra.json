@@ -35,12 +35,6 @@
       "cat": "brand",
       "ar": "علامة رقمية قصيرة تعني «تسعة»: مناسبة لتطبيق أو شركة ناشئة أو علامة رياضية وأزياء، وتحمل إيحاء «السحابة التاسعة»",
       "en": "A short numeric brand meaning ‘nine’: suited to an app, a startup, or a sports and fashion label, evoking ‘cloud nine’"
-    },
-    {
-      "name": "Pays",
-      "cat": "fintech",
-      "ar": "منصة مدفوعات رقمية، بوابة دفع إلكتروني، تطبيق تحويل أموال، أو علامة تجارية لخدمات التكنولوجيا المالية",
-      "en": "A digital payments platform, payment gateway, money transfer app, or a fintech brand"
     }
   ],
   "categories": {}
