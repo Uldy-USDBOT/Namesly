@@ -39,8 +39,14 @@
     {
       "name": "Pays",
       "cat": "finance",
-      "ar": "منصة مدفوعات رقمية، بوابة دفع إلكتروني، تطبيق تحويل أموال، أو علامة تجارية لخدمات التكنولوجيا المالية",
-      "en": "A digital payments platform, payment gateway, money transfer app, or a fintech brand"
+      "ar": "منصة مدفوعات وتحويلات رقمية، محفظة إلكترونية، أو بوابة دفع للتجار والمتاجر الإلكترونية",
+      "en": "A digital payments and transfers platform, an e-wallet, or a payment gateway for merchants and online stores"
+    },
+    {
+      "name": "Margin",
+      "cat": "finance",
+      "ar": "منصة مالية لإدارة الأرباح والهوامش، أداة تحليل تكاليف وربحية للشركات، أو علامة استثمارية",
+      "en": "A financial platform for managing profits and margins, a cost and profitability analysis tool for businesses, or an investment brand"
     }
   ],
   "categories": {}
