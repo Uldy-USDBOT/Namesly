@@ -96,7 +96,8 @@ footer h4{font:800 .72rem Inter;letter-spacing:.18em;color:var(--lt);margin-bott
 footer p,footer a.l{color:rgba(255,255,255,.72);font-size:.92rem}footer a.l{display:block;margin-bottom:10px}footer a.l:hover{color:#fff}
 footer .soc{justify-content:flex-start;margin-top:14px}footer .soc a{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#dbe6b9}footer .soc a:hover{background:var(--ol2);color:#fff}
 .bt{border-top:1px solid rgba(255,255,255,.1);padding:18px 0;font-size:.78rem;color:rgba(255,255,255,.5);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px}
-/*footer-icons*/#soc2{margin-top:14px}#soc2 a{font-size:0;padding:0;width:42px;height:42px;justify-content:center;border-radius:12px;gap:0}#soc2 a svg{width:19px;height:19px;margin:0}#soc1{margin-top:22px}#soc1 a{font-size:0;padding:0;width:42px;height:42px;justify-content:center;border-radius:12px;gap:0}#soc1 a svg{width:19px;height:19px;margin:0}.fi svg,.ico svg,.ic svg,.num svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block;margin:auto}.ic svg{width:20px;height:20px}</style>
+/*footer-icons*/#soc2{margin-top:14px}#soc2 a{font-size:0;padding:0;width:42px;height:42px;justify-content:center;border-radius:12px;gap:0}#soc2 a svg{width:19px;height:19px;margin:0}#soc1{margin-top:22px}#soc1 a{font-size:0;padding:0;width:42px;height:42px;justify-content:center;border-radius:12px;gap:0}#soc1 a svg{width:19px;height:19px;margin:0}.fi svg,.ico svg,.ic svg,.num svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;display:block;margin:auto}.ic svg{width:20px;height:20px}#grid:not(.all) .more{display:none}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="lgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6B8E23"/><stop offset="1" stop-color="#3F5220"/></linearGradient></defs>
@@ -135,6 +136,7 @@ footer .soc{justify-content:flex-start;margin-top:14px}footer .soc a{background:
 <h2 class="t disp"><span data-ar="جميع النطاقات" data-en="All Available"></span> <em data-ar="المتاحة للاستثمار" data-en="Domains for Investment"></em></h2>
 <p class="sub2" data-ar="ابحث في كامل المحفظة أو صفِّ النطاقات حسب المجال." data-en="Search the full portfolio or filter domains by category."></p>
 <div class="g c3" id="grid"></div>
+<div class="tc" style="text-align:center;margin-top:34px"><a id="mr" class="btn bg" href="domains.html" data-ar="تصفح جميع النطاقات المميزة ←" data-en="Browse all featured domains →"></a></div>
 <div class="none" id="nr"><h3 class="disp" style="font-size:1.6rem" data-ar="لا توجد نتائج" data-en="No results found"></h3><p style="margin-top:8px" data-ar="جرّب كلمة بحث مختلفة أو اختر قسماً آخر." data-en="Try a different search term or choose another category."></p></div>
 </div></section>
 
@@ -293,7 +295,7 @@ function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g
 function A(a,e,tag,cls){tag=tag||'span';return '<'+tag+(cls?' class="'+cls+'"':'')+' data-ar="'+esc(a)+'" data-en="'+esc(e)+'">'+esc(T(a,e))+'</'+tag+'>'}
 function build(){
  $('chips').innerHTML='<button class="chip" type="button" data-c="all">'+T('جميع الأقسام','All Categories')+'</button>'+Object.keys(C).map(function(k){return '<button class="chip" type="button" data-c="'+k+'">'+T(C[k][0],C[k][1])+'</button>'}).join('');
- $('grid').innerHTML=D.map(function(d){var m=encodeURIComponent('مرحباً، أنا مهتم بنطاق '+d[0]+'.ly');return '<article class="card" data-c="'+d[1]+'" id="domain-'+d[0].toLowerCase()+'"><div class="top"><span class="tag">'+esc(T(C[d[1]][0],C[d[1]][1]))+'</span><span class="tag2">.LY</span></div><h3>'+d[0]+'<i>.ly</i></h3><p>'+esc(T(d[2],d[3]))+'</p><div class="rule"></div><div class="btns"><button class="of" type="button" data-n="'+d[0]+'.ly">'+T('قدّم عرضاً','Make Offer')+'</button><a class="dtl" href="'+(d[4]?'domain.html?d=':'domains/')+d[0].toLowerCase()+(d[4]?'':'.html')+'">'+T('التفاصيل','Details')+'</a><a class="ic" href="https://wa.me/218917021437?text='+m+'" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#wi"/></svg></a></div></article>'}).join('');
+ $('grid').innerHTML=ORD().slice(0,10).map(function(d,k){var m=encodeURIComponent('مرحباً، أنا مهتم بنطاق '+d[0]+'.ly');return '<article class="card'+(k>=10?' more':'')+'" data-c="'+d[1]+'" id="domain-'+d[0].toLowerCase()+'"><div class="top"><span class="tag">'+esc(T(C[d[1]][0],C[d[1]][1]))+'</span><span class="tag2">.LY</span></div><h3>'+d[0]+'<i>.ly</i></h3><p>'+esc(T(d[2],d[3]))+'</p><div class="rule"></div><div class="btns"><button class="of" type="button" data-n="'+d[0]+'.ly">'+T('قدّم عرضاً','Make Offer')+'</button><a class="dtl" href="'+(d[4]?'domain.html?d=':'domains/')+d[0].toLowerCase()+(d[4]?'':'.html')+'">'+T('التفاصيل','Details')+'</a><a class="ic" href="https://wa.me/218917021437?text='+m+'" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#wi"/></svg></a></div></article>'}).join('');
  $('ds').innerHTML=D.map(function(d){return '<option value="'+d[0]+'.ly">'+d[0]+'.ly</option>'}).join('')+'<option value="other">'+T('نطاق آخر / استفسار عام','Other Domain / General Inquiry')+'</option>';
  $('whyl').innerHTML=WY.map(function(s){return '<li><span>'+A(s[1],s[2],'b')+A(s[3],s[4],'span')+'</span></li>'}).join('');
  $('stories').innerHTML=ST.map(function(s){return '<div class="box"><div class="ico">'+IC(s[0])+'</div><h3>'+s[1]+'</h3>'+A(s[2],s[3],'p')+'</div>'}).join('');
@@ -304,6 +306,7 @@ function build(){
  $('soc1').innerHTML=SO;$('soc2').innerHTML=SO;
  $('q').placeholder=T('ابحث عن النطاقات... جرّب Banking أو Marine','Search domains... try bank, fintech, marine');
 }
+var EXP=false;var PRI=['fintech','banking','company','protocol','marine','superior','mogul','monaco','margin','pays'];function ORD(){var a=D.slice();function r(x){var k=PRI.indexOf(x[0].toLowerCase());return k<0?99:k}a.sort(function(x,y){return r(x)-r(y)});return a}
 function filt(){
  var q=$('q').value.trim().toLowerCase(),n=0;
  document.querySelectorAll('.card[data-c]').forEach(function(c){var ok=(cat==='all'||c.dataset.c===cat)&&(!q||c.textContent.toLowerCase().indexOf(q)>-1);c.classList.toggle('dis',!ok);if(ok)n++});
@@ -331,6 +334,7 @@ document.addEventListener('DOMContentLoaded',function(){
  var mb=$('mb'),mp=$('mp');
  mb.onclick=function(){var o=mp.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'×':'☰'};
  mp.querySelectorAll('a').forEach(function(a){a.onclick=function(){mp.classList.remove('open');mb.textContent='☰'}});
+ 
  lang(s);
  try{fetch('domains-extra.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(x){if(!x)return;var k=x.categories||{};Object.keys(k).forEach(function(c){C[c]=k[c]});(x.domains||[]).forEach(function(e){if(!D.some(function(d){return d[0].toLowerCase()===e.name.toLowerCase()}))D.push([e.name,e.cat,e.ar,e.en,'x'])});lang(L)}).catch(function(){})}catch(e){}
 });
