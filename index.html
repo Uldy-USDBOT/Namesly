@@ -111,7 +111,7 @@ footer .soc{justify-content:flex-start;margin-top:14px}footer .soc a{background:
 <a class="wa hdwa" href="https://wa.me/218917021437" target="_blank" rel="noopener"><svg><use href="#wi"/></svg>WhatsApp</a>
 <button id="mb" type="button" aria-label="Menu" aria-expanded="false">☰</button></div>
 </div>
-<div id="mp"><a href="#domains" data-ar="النطاقات المتاحة" data-en="Available Domains"></a><a href="#about" data-ar="قصة .ly" data-en="The .ly Story"></a><a href="#why" data-ar="لماذا نحن؟" data-en="Why Us?"></a><a href="sales.html" data-ar="مبيعات سابقة" data-en="Past Sales"></a><a href="about.html" data-ar="عن Names.ly" data-en="About Names.ly"></a><a href="contact.html" data-ar="اتصل بنا" data-en="Contact Us"></a></div>
+<div id="mp"><a href="#domains" data-ar="النطاقات المتاحة" data-en="Available Domains"></a><a href="#about" data-ar="قصة .ly" data-en="The .ly Story"></a><a href="#why" data-ar="لماذا نحن؟" data-en="Why Us?"></a><a href="sales.html" data-ar="مبيعات سابقة" data-en="Past Sales"></a><a href="about.html" data-ar="نبذة عنا" data-en="About Us"></a><a href="contact.html" data-ar="اتصل بنا" data-en="Contact Us"></a></div>
 </div></header>
 
 <main id="top">
@@ -119,7 +119,7 @@ footer .soc{justify-content:flex-start;margin-top:14px}footer .soc a{background:
 <span class="pill" data-ar="NAMES.LY • نطاقات .LY فاخرة" data-en="NAMES.LY • PREMIUM .LY DOMAINS"></span>
 <h1 class="disp"><span data-ar="امتلك النطاق الذي" data-en="Own the Domain That"></span><br><em data-ar="سيبني علامتك" data-en="Will Build Your Brand"></em></h1>
 <p class="sub" data-ar="مجموعة حصرية من نطاقات .ly القصيرة التي لا تُنسى — مثالية للشركات الناشئة والمشاريع الطموحة." data-en="An exclusive collection of short, memorable .ly domains — perfect for startups and ambitious ventures."></p>
-<div class="srch"><input id="q" type="search"><button id="go" type="button" data-ar="بحث" data-en="Search"></button></div>
+<div class="srch"><input id="q" type="search" placeholder="ابحث عن نطاق" data-ar-placeholder="ابحث عن نطاق" data-en-placeholder="Search domains"><button id="go" type="button" data-ar="بحث" data-en="Search"></button></div>
 <div class="try"><span data-ar="جرّب:" data-en="Try:"></span><button type="button" data-t="Bank">Banking</button><button type="button" data-t="Fintech">Fintech</button><button type="button" data-t="Marine">Marine</button><button type="button" data-t="Genesis">Genesis</button></div>
 <div class="chips" id="chips"></div>
 <p class="cnt" id="cnt"></p>
@@ -305,7 +305,7 @@ function build(){
  $('adv').innerHTML=AV.map(function(s){return '<div class="box"><div class="ico">'+IC(s[0])+'</div>'+A(s[1],s[2],'h4')+A(s[3],s[4],'p')+'</div>'}).join('');
  $('steps').innerHTML=SP.map(function(s,i){return '<div class="box"><div class="num">'+(i+1)+'</div>'+A(s[0],s[1],'h3')+'</div>'}).join('');
  $('soc1').innerHTML=SO;$('soc2').innerHTML=SO;
- $('q').placeholder=T('ابحث عن النطاقات... جرّب Banking أو Marine','Search domains... try bank, fintech, marine');
+ $('q').placeholder=T('ابحث عن نطاق','Search domains');
 }
 var EXP=false;var PRI=['fintech','banking','company','protocol','marine','superior','mogul','monaco','margin','pays'];function ORD(){var a=D.slice();function r(x){var k=PRI.indexOf(x[0].toLowerCase());return k<0?99:k}a.sort(function(x,y){return r(x)-r(y)});return a}
 function filt(){
